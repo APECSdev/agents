@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "apecs",
-      "description": "Build on APECS Dev — 10 chain Workspaces, Sandbox experiments, SIWE connect hub, ads auction and sponsors (bundled MCP connector)",
+      "description": "Build on APECS Dev — 11 chain Workspaces, Sandbox experiments, SIWE connect hub, ads auction and sponsors (bundled MCP connector)",
       "source": "./",
       "homepage": "https://apecs.dev",
       "repository": "https://github.com/APECSdev/agents",

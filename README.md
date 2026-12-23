@@ -1,6 +1,6 @@
 # APECS Dev Agent Skills
 
-The agent skill for [APECS Dev](https://apecs.dev) — a permissionless, multi-chain platform for P2P electronic cash Builders, focused on UTXO-based networks. Enables AI agents to discover and work with the 10 chain Workspaces (Akash, Avalanche, Bitcoin, Bitcoin Cash, Dash, eCash, Flux, Monero, Nexa, RISCy), the Sandbox experiments, the `/connect` SIWE wallet hub, the APECS MCP server, the ads auction and the crypto-only sponsor program. Agent Skills spec compliant. Works with Claude Code, Cursor, `npx skills`.
+The agent skill for [APECS Dev](https://apecs.dev) — a permissionless, multi-chain platform for P2P electronic cash Builders, focused on UTXO-based networks. Enables AI agents to discover and work with the 11 chain Workspaces (Akash, Avalanche, Bitcoin, Bitcoin Cash, Dash, eCash, Flux, Monero, Nexa, RISCy, Zcash), the Sandbox experiments, the `/connect` SIWE wallet hub, the APECS MCP server, the ads auction and the crypto-only sponsor program. Agent Skills spec compliant. Works with Claude Code, Cursor, `npx skills`.
 
 ## Status
 
@@ -59,7 +59,7 @@ Human setup guide: [https://apecs.dev/mcp](https://apecs.dev/mcp).
 | Path | Purpose |
 | --- | --- |
 | `skills/apecs/SKILL.md` | Main skill — routing table + non-negotiable facts |
-| `skills/apecs/references/workspaces.md` | The 10 chain Workspaces and their live skill URLs |
+| `skills/apecs/references/workspaces.md` | The 11 chain Workspaces and their live skill URLs |
 | `skills/apecs/references/connect.md` | The `/connect` hub and the SIWE (EIP-4361) flow |
 | `skills/apecs/references/mcp.md` | MCP endpoint, tools, client registration, smoke test |
 | `skills/apecs/references/sandbox.md` | The 21 Sandbox experiments |

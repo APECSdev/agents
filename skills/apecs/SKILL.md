@@ -1,6 +1,6 @@
 ---
 name: apecs
-description: "Build on or use APECS Dev (apecs.dev) — a permissionless, multi-chain platform for P2P electronic cash Builders, focused on UTXO-based networks. Covers the 10 chain Workspaces (Akash, Avalanche, Bitcoin, Bitcoin Cash, Dash, eCash, Flux, Monero, Nexa, RISCy), the Sandbox experiments (Address, Authentication, BitDB, BitVM, CoinJoin, CouchDB, Cryptography, Decode, Elasticsearch, Events, Hardware, Hashing, Libp2p, Messaging, Nexa Daemon, Query, SLPDB, Transactions, U2F, Zero Knowledge, Android ADB), the /connect wallet hub (SIWE / EIP-4361 live), the APECS MCP server, the ads auction and the crypto-only sponsor program. Triggers: APECS, apecs.dev, any of the 10 chain names in an APECS context, SIWE connect, BCH/ECX workspace, ads auction, sponsor APECS."
+description: "Build on or use APECS Dev (apecs.dev) — a permissionless, multi-chain platform for P2P electronic cash Builders, focused on UTXO-based networks. Covers the 11 chain Workspaces (Akash, Avalanche, Bitcoin, Bitcoin Cash, Dash, eCash, Flux, Monero, Nexa, RISCy, Zcash), the Sandbox experiments (Address, Authentication, BitDB, BitVM, CoinJoin, CouchDB, Cryptography, Decode, Elasticsearch, Events, Hardware, Hashing, Libp2p, Messaging, Nexa Daemon, Query, SLPDB, Transactions, U2F, Zero Knowledge, Android ADB), the /connect wallet hub (SIWE / EIP-4361 live), the APECS MCP server, the ads auction and the crypto-only sponsor program. Triggers: APECS, apecs.dev, any of the 11 chain names in an APECS context, SIWE connect, BCH/ECX workspace, ads auction, sponsor APECS."
 metadata:
   author: APECS Dev
   version: "1.0.0"
@@ -29,7 +29,7 @@ Routes by **task → touchpoint**:
 The site serves the current published copy of every skill — fetch, don't recall:
 
 - Root: `https://apecs.dev/SKILL.md`
-- Per chain: `https://apecs.dev/<chain>/SKILL.md` (`avax bsc btc bch dash ecx eth xmr nexa trx`)
+- Per chain: `https://apecs.dev/<chain>/SKILL.md` (`akt avax btc bch dash ecx flux xmr nexa riscy zec`)
 - Machine-readable index: `https://apecs.dev/.well-known/agent-skills/index.json`
 
 A web fetch tool may summarize and drop details — fetch the raw Markdown when instructions matter.

@@ -1,7 +1,10 @@
-# Workspaces — the 10 supported chains
+# Workspaces — the 11 supported chains
 
-Sorted alphabetically. Every Workspace ships a landing page plus live block and
-transaction viewers — except RISCy, which is in development (landing only).
+Sorted alphabetically. Every Workspace ships a landing page plus block and
+transaction viewer pages — except RISCy, which is in development (landing
+only). Two landing pages carry live data: Bitcoin Cash (apecs-api Chipnet
+endpoints) and eCash (the public explorer.ecash.com REST API); the viewer
+pages for every chain are scaffolded — not yet wired to live data feeds.
 Routes are lowercase; capitalized URLs also resolve in SSR.
 
 | Chain | Symbol | Path | Pages | Live skill |
@@ -16,6 +19,7 @@ Routes are lowercase; capitalized URLs also resolve in SSR.
 | Monero | XMR | `/xmr` | landing · blocks · txs | `https://apecs.dev/xmr/SKILL.md` |
 | Nexa | NEXA | `/nexa` | landing · blocks · txs | `https://apecs.dev/nexa/SKILL.md` |
 | RISCy | — | `/riscy` | landing only (in development) | `https://apecs.dev/riscy/SKILL.md` |
+| Zcash | ZEC | `/zec` | landing · blocks · txs | `https://apecs.dev/zec/SKILL.md` |
 
 Index page for humans: `https://apecs.dev/workspaces`.
 
